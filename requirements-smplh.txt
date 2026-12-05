@@ -1,0 +1,3 @@
+-r requirements.txt
+smplx==0.1.28
+h5py==3.10.0

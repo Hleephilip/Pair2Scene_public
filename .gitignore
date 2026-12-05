@@ -1,0 +1,12 @@
+.external/
+checkpoints/
+data/
+results/
+body_models/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.DS_Store
+.ruff_cache/

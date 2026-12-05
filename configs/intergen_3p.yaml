@@ -1,0 +1,33 @@
+PRIOR:
+  TYPE: intergen
+  CHECKPOINT: checkpoints/intergen.ckpt
+  NORMALIZATION_DIR: data
+
+SCENE:
+  PEOPLE: 3
+  FRAMES: 210
+  PROMPT: "People are having an intense argument."
+  # SOURCE j -> TARGET i: predict person i conditioned on person j.
+  EDGES:
+    - {SOURCE: 1, TARGET: 0}
+    - {SOURCE: 2, TARGET: 0}
+    - {SOURCE: 0, TARGET: 1}
+    - {SOURCE: 0, TARGET: 2}
+  GROUPS: [[0], [1, 2]]
+
+SAMPLING:
+  STEPS: 50
+  CFG_SCALE: 3.5
+  SEED: 0
+  NUM_SAMPLES: 1
+
+LOSSES:
+  COL_WEIGHT: 1000.0
+  RELATED_MARGIN: 0.3
+  UNRELATED_MARGIN: 0.5
+  COH_WEIGHT: 100.0
+  COH_RADIUS: 0.6
+  SEP_WEIGHT: 100.0
+  SEP_MARGIN: 1.0
+
+OUTPUT_DIR: results/intergen_3p
