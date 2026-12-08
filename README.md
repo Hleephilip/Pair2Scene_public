@@ -1,6 +1,9 @@
 <h1 align="center">Pair2Scene: Training-Free Composition of Diffusion Priors for Multi-Person Motion Synthesis</h1>
 
-<p align="center"><a href="https://hleephilip.github.io/Pair2Scene/"><img src="https://img.shields.io/badge/Project%20Page-2563EB?style=for-the-badge" alt="Project Page"></a></p>
+<p align="center">
+  <a href="https://arxiv.org/abs/2612.08901"><img src="https://img.shields.io/badge/arXiv-2612.08901-B31B1B?style=for-the-badge&amp;logo=arxiv&amp;logoColor=white" alt="arXiv"></a>
+  <a href="https://hleephilip.github.io/Pair2Scene/"><img src="https://img.shields.io/badge/Project%20Page-2563EB?style=for-the-badge" alt="Project Page"></a>
+</p>
 
 <p align="center"><a href="https://hleephilip.github.io/">Hyunsoo Lee</a> · <a href="https://ppolon.github.io/">Jonghyun Choi</a></p>
 
@@ -14,8 +17,8 @@ This release provides multi-person generation with **InterGen**, two-person gene
 ## Installation
 
 The reference environment is Linux, Python 3.8, PyTorch 2.1.2 with CUDA 12.1.
-We use an NVIDIA RTX A6000 (48 GB) in the reference environment.
-FFmpeg must be available on `PATH` for MP4 output.
+We use a single NVIDIA RTX A6000 GPU in the reference environment.
+FFmpeg should be available on `PATH` for MP4 output.
 
 ```bash
 conda create -n pair2scene python=3.8
