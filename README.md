@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2612.08901"><img src="https://img.shields.io/badge/arXiv-2612.08901-B31B1B?style=for-the-badge&amp;logo=arxiv&amp;logoColor=white" alt="arXiv"></a>
-  <a href="https://hleephilip.github.io/Pair2Scene/"><img src="https://img.shields.io/badge/Project%20Page-2563EB?style=for-the-badge" alt="Project Page"></a>
+  <a href="https://hleephilip.github.io/Pair2Scene/"><img src="https://img.shields.io/badge/Project-Website-2563EB?style=for-the-badge" alt="Project Website"></a>
 </p>
 
 <p align="center"><a href="https://hleephilip.github.io/">Hyunsoo Lee</a> · <a href="https://ppolon.github.io/">Jonghyun Choi</a></p>
